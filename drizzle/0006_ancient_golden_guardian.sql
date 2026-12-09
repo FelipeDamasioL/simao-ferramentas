@@ -1,0 +1,1 @@
+ALTER TABLE `products` ADD `review_notes` text DEFAULT '' NOT NULL;

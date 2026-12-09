@@ -1,0 +1,141 @@
+.managed-banners{padding-top:0;background:#171a16}.managed-slides{position:relative;display:grid;background:#171a16}.managed-slide{grid-area:1/1;min-width:0;visibility:hidden;opacity:0;pointer-events:none;transition:opacity .25s ease}.managed-slide.is-active{visibility:visible;opacity:1;pointer-events:auto}.managed-slides--with-text .managed-slide--artwork{position:absolute;inset:0}.managed-banner{position:relative;isolation:isolate;min-height:400px;background:#171a16;overflow:hidden;color:white;display:flex;align-items:center}.managed-banner picture{position:absolute;inset:0 0 0 auto;width:68%;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 35%)}.managed-banner picture img{width:100%;height:100%;object-fit:cover;object-position:right center}.managed-banner-content{padding:28px max(32px,calc((100vw - 1240px)/2));width:100%;pointer-events:none}.managed-banner-content>.eyebrow{color:#ffe05e}.managed-banner-content h1,.managed-banner-content h2{font-family:var(--display);font-size:48px;line-height:1.06;margin:12px 0;max-width:58%;overflow-wrap:anywhere}.managed-banner-content h1 span,.managed-banner-content h2 span{color:#ffdc2c;margin-left:8px}.managed-banner-content>p{font-size:13px;max-width:52%;line-height:1.6}.managed-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:14px 0 6px;max-width:55%}.managed-price small{flex-basis:100%;color:#ffe05e;text-transform:uppercase;font-weight:750;font-size:10px;letter-spacing:1px}.managed-price strong{font-size:40px;line-height:1.2;white-space:nowrap}.managed-price span{font-size:11px}.managed-banner-content .button{pointer-events:auto;min-height:44px;padding:12px 18px;font-size:12px;margin:12px 0;gap:20px}.managed-note{color:#fff2b6;margin:0}.quote-benefits{padding:20px 0;border-block:1px solid #d9ddce;margin-bottom:20px}.quote-benefits label{display:block;font-weight:700;font-size:13px;margin-bottom:8px}.quote-coupon-row{display:flex;gap:8px}.quote-coupon-row input{min-width:0;width:100%;padding:10px;border:1px solid #7b846f;border-radius:5px;text-transform:uppercase}.quote-coupon-row button{padding:10px;background:#ffdb2b;color:#151812;border:1px solid #6d5c11;border-radius:5px;font-weight:750}.quote-benefits p{font-size:12px;line-height:1.5;margin-top:8px;color:#38422c}.quote-benefits a{font-weight:700;text-decoration:underline}.temporary-password-message{padding:18px;background:#fff0b7;border:1px solid #a28619;color:#282916}.temporary-password-mode #profile-form,.temporary-password-mode .customer-shopping{display:none!important}.temporary-password-mode #password-form{display:block!important}
+@media(max-width:700px){.managed-banner{min-height:0;display:block}.managed-banner picture{width:54%;height:230px;mask-image:linear-gradient(90deg,transparent,#000 22%)}.managed-banner picture img{object-fit:cover}.managed-banner-content{padding:20px}.managed-banner-content>.eyebrow{font-size:8px;max-width:48%;display:block}.managed-banner-content h1,.managed-banner-content h2{font-size:34px;max-width:48%;min-height:118px;margin:12px 0;line-height:1.06}.managed-banner-content h1 span,.managed-banner-content h2 span{display:block;margin:4px 0 0}.managed-banner-content>p{max-width:48%;font-size:11px}.managed-banner-content .managed-price{margin-top:24px;max-width:100%;padding-top:14px;border-top:1px solid #ffffff30}.managed-price strong{font-size:34px}.managed-banner-content .managed-terms,.managed-banner-content .managed-note{max-width:100%}.managed-banner-content .button{width:100%;margin:14px 0 10px}.managed-banner-content>.managed-note{font-size:11px}.quote-coupon-row button{font-size:12px}}
+.temporary-password-mode .account-summary,.temporary-password-mode .customer-account-columns>.customer-card:first-child,.temporary-password-mode #shopping-account{display:none!important}.temporary-password-mode .customer-account-columns{display:block}.temporary-password-mode .security-card{max-width:560px;margin-inline:auto}
+@media(max-width:700px){.managed-banner picture img{-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 78%,transparent 100%)}}
+
+/* Text banners determine the shared height; artwork fits inside it without cropping. */
+.managed-artwork{display:block;height:400px;background:#171a16;color:white}
+.managed-artwork picture,.managed-artwork img{display:block;width:100%;height:100%}
+.managed-artwork img{object-fit:contain}
+.managed-slides--with-text .managed-artwork{height:100%}
+.managed-artwork:focus-visible{outline:3px solid #ffda2a;outline-offset:-3px}
+.managed-controls{display:flex;justify-content:center;align-items:center;gap:14px;padding:5px 16px;background:#f6f7f3;color:#171a16;border-bottom:1px solid #e6e7e1}
+.managed-dots{display:flex;gap:2px;align-items:center}
+.managed-dot{display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;background:transparent;border:0;border-radius:50%;cursor:pointer}
+.managed-dot-circle{position:relative;display:block;width:16px;height:16px;overflow:hidden;border:1.5px solid #74786e;border-radius:50%;background:#fff}
+.managed-dot-circle::after{content:'';position:absolute;inset:0;background:#10130f;transform:scaleY(var(--banner-progress,0));transform-origin:bottom}
+.managed-dot.is-active .managed-dot-circle{border-color:#10130f;box-shadow:0 0 0 3px #ffdc2c}
+.managed-play{display:flex;align-items:center;justify-content:center;gap:8px;min-width:112px;min-height:44px;padding:8px 12px;border:1px solid #a5aa9c;border-radius:22px;background:#fff;color:#171a16;font-size:12px;font-weight:700;cursor:pointer}
+.managed-play:hover{background:#ffeb91}
+.managed-dot:focus-visible,.managed-play:focus-visible{outline:2px solid #171a16;outline-offset:2px}
+.managed-play-icon{position:relative;width:12px;height:14px}
+.managed-play-icon::before,.managed-play-icon::after{content:'';position:absolute;top:1px;bottom:1px;width:4px;background:currentColor;border-radius:1px}
+.managed-play-icon::before{left:0}.managed-play-icon::after{right:0}
+.managed-play[aria-pressed=true] .managed-play-icon::before{width:12px;clip-path:polygon(0 0,100% 50%,0 100%)}
+.managed-play[aria-pressed=true] .managed-play-icon::after{display:none}
+@media(max-width:700px){.managed-artwork{height:auto;aspect-ratio:1351/1164}.managed-slides--with-text .managed-artwork{aspect-ratio:auto}}
+@media(prefers-reduced-motion:reduce){.managed-slide{transition:none}}
+
+/* Large campaign lettering, with conditions kept outside the photo detail. */
+.managed-banner--black-friday{min-height:400px;background:#111610}
+.managed-banner--black-friday::before{content:'';position:absolute;top:22px;right:26px;width:142px;height:19px;z-index:0;pointer-events:none;transform:skewX(-28deg);background:repeating-linear-gradient(90deg,#ffdc2c 0 18px,transparent 18px 28px);opacity:.9}
+.managed-banner--black-friday::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#111610 0%,#111610f2 28%,#1116108c 53%,#11161014 80%)}
+.managed-banner--black-friday picture{width:78%;mask-image:linear-gradient(90deg,transparent 0%,#000 28%)}
+.managed-banner--black-friday picture img{object-fit:cover;object-position:right 49%}
+.managed-banner--black-friday .managed-banner-content{position:relative;z-index:1;padding-top:18px;padding-bottom:18px}
+.managed-banner--black-friday .managed-banner-content>.managed-black-friday-kicker{display:flex;align-items:center;gap:10px;margin:0 0 9px;font-size:12px;line-height:1.2;font-weight:850;letter-spacing:2.4px;color:#ffdf45}
+.managed-black-friday-kicker::before{content:'';width:26px;height:3px;background:#ffdc2c}
+.managed-banner--black-friday .managed-banner-content h1,.managed-banner--black-friday .managed-banner-content h2{font-size:clamp(44px,4.5vw,60px);line-height:.98;font-weight:750;letter-spacing:.4px;text-transform:uppercase;margin:0;max-width:67%;overflow-wrap:normal}
+.managed-banner--black-friday .managed-banner-content h1 span,.managed-banner--black-friday .managed-banner-content h2 span{display:block;margin:6px 0 0;font-size:clamp(124px,12vw,166px);line-height:.9;letter-spacing:-3px;color:#ffdc2c;text-shadow:0 4px 24px #0004}
+.managed-banner--black-friday .managed-banner-content>.managed-black-friday-scope{display:inline-block;max-width:65%;font-size:18px;line-height:1.25;font-weight:850;letter-spacing:.3px;text-transform:uppercase;margin:13px 0 0;padding:7px 15px;background:#ffdc2c;color:#171a16;box-shadow:5px 5px 0 #ffdc2c27;transform:rotate(-1.5deg)}
+.managed-black-friday-bottom{display:flex;align-items:center;gap:22px;max-width:780px;margin-top:17px}
+.managed-banner--black-friday .managed-banner-content .button{flex-shrink:0;min-height:46px;min-width:168px;justify-content:center;font-size:14px;font-weight:800;margin:0;padding:12px 22px;box-shadow:0 6px 22px #0002}
+.managed-black-friday-terms{min-width:0;max-width:530px;padding:0}
+.managed-black-friday-terms .managed-note{font-size:12px;line-height:1.45;color:#f0f2e9;margin:0}
+.managed-black-friday-deadline{display:flex;flex-wrap:wrap;gap:2px 8px;margin:6px 0 0;font-size:12px;line-height:1.4;color:#e5e8dd}
+.managed-black-friday-deadline time{color:#ffdf59;font-weight:800}
+@media(min-width:701px) and (max-width:1000px){
+ .managed-banner--black-friday .managed-banner-content h1,.managed-banner--black-friday .managed-banner-content h2{font-size:44px;max-width:72%}
+ .managed-banner--black-friday .managed-banner-content h1 span,.managed-banner--black-friday .managed-banner-content h2 span{font-size:126px}
+ .managed-banner--black-friday .managed-banner-content>.managed-black-friday-scope{max-width:68%;font-size:17px}
+ .managed-banner--black-friday picture{width:85%}
+ .managed-black-friday-bottom{max-width:90%;gap:18px}
+}
+@media(max-width:700px){
+ .managed-banner--black-friday{min-height:430px}
+ .managed-banner--black-friday::before{top:23px;right:21px;width:73px;height:12px;background:repeating-linear-gradient(90deg,#ffdc2c 0 11px,transparent 11px 18px)}
+ .managed-banner--black-friday::after{background:linear-gradient(90deg,#111610f5 0%,#111610dd 22%,#11161085 68%,#11161040 100%),linear-gradient(0deg,#111610 0%,transparent 66%)}
+ .managed-banner--black-friday picture{width:100%;height:100%;mask-image:linear-gradient(90deg,transparent 0%,#000 22%)}
+ .managed-banner--black-friday picture img{object-position:80% center;opacity:.65;-webkit-mask-image:none;mask-image:none}
+ .managed-banner--black-friday .managed-banner-content{display:flex;flex-direction:column;align-items:flex-start;min-height:430px;height:100%;padding:21px 20px 18px}
+ .managed-banner--black-friday .managed-banner-content>.managed-black-friday-kicker{font-size:10px;letter-spacing:1.6px;max-width:73%;margin-bottom:20px;gap:7px}
+ .managed-black-friday-kicker::before{width:17px;height:2px}
+ .managed-banner--black-friday .managed-banner-content h1,.managed-banner--black-friday .managed-banner-content h2{font-size:clamp(36px,10.8vw,48px);line-height:1;min-height:0;max-width:100%;margin:0}
+ .managed-banner--black-friday .managed-banner-content h1 span,.managed-banner--black-friday .managed-banner-content h2 span{font-size:clamp(86px,26vw,118px);line-height:.94;letter-spacing:-2px;margin:8px 0 0;white-space:nowrap}
+ .managed-banner--black-friday .managed-banner-content>.managed-black-friday-scope{max-width:100%;font-size:17px;line-height:1.2;margin:16px 0 20px;padding:8px 13px}
+ .managed-black-friday-bottom{display:flex;flex-direction:column;align-items:stretch;gap:12px;width:100%;max-width:100%;margin-top:auto}
+ .managed-banner--black-friday .managed-banner-content .button{width:100%;min-height:46px;margin:0;font-size:14px}
+ .managed-black-friday-terms{width:100%;max-width:100%}
+ .managed-black-friday-terms .managed-note{font-size:12px;line-height:1.45;max-width:100%}
+ .managed-black-friday-deadline{font-size:11px;gap:2px 8px;margin-top:7px}
+}
+
+/* Live copy over a photo scene fills the width without letterboxing the artwork. */
+.managed-slide>.managed-banner{height:100%}
+.managed-banner--rain picture{width:min(68%,800px);mask-image:linear-gradient(90deg,transparent,#000 36%)}
+.managed-banner--rain .managed-banner-content h1 span,.managed-banner--rain .managed-banner-content h2 span{display:block;margin-left:0}
+.managed-banner--rain .managed-banner-content{padding-top:22px;padding-bottom:22px}
+.managed-banner--rain .managed-banner-content h1,.managed-banner--rain .managed-banner-content h2{font-size:44px;margin:10px 0;max-width:54%}
+.managed-rain-information{max-width:50%;margin:10px 0 0}
+.managed-rain-brands{color:#ffe05e;font-size:13px;line-height:1.5;margin:0 0 10px}
+.managed-rain-options{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}
+.managed-rain-options>div{border-left:2px solid #ffdc2c;padding:2px 10px;background:linear-gradient(90deg,#242a21cc,transparent)}
+.managed-rain-options dt{color:#fff;font-size:13px;font-weight:750;line-height:1.5}
+.managed-rain-options dd{color:#e5e9df;font-size:11px;line-height:1.6;margin:3px 0 0}
+.managed-rain-guidance{color:#f1f3e9;font-size:12px;line-height:1.5;margin:10px 0 0}
+.managed-banner--welding picture{width:min(72%,920px);mask-image:linear-gradient(90deg,transparent,#000 28%)}
+.managed-banner--welding .managed-banner-content{padding-top:24px;padding-bottom:24px}
+.managed-banner--welding .managed-banner-content h1,.managed-banner--welding .managed-banner-content h2{font-size:44px;max-width:56%;margin:10px 0}
+.managed-banner--welding .managed-banner-content>.managed-welding-specification{margin:8px 0 12px;font-size:14px;color:#f0f1e9}
+.managed-welding-specification span{margin:0 6px;color:#ffdc2c}
+.managed-banner--welding .managed-welding-price{margin:12px 0 10px}
+.managed-banner--welding .managed-welding-price strong{font-size:44px;letter-spacing:-1px}
+.managed-banner--welding .managed-welding-price--sale{margin-top:8px;margin-bottom:6px;row-gap:3px}
+.managed-welding-price--sale small{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.managed-welding-previous{color:#fff;font-size:20px;font-weight:750;letter-spacing:0;text-decoration-thickness:1.5px}
+.managed-welding-price .managed-welding-discount{padding:5px 8px;border-radius:4px;background:#ffdc2c;color:#171a16;font-size:15px;font-weight:850;letter-spacing:.3px;line-height:1.2}
+.managed-welding-deadline{flex-basis:100%;color:#ffe05e;font-size:11px;line-height:1.5}
+.managed-welding-formats{display:flex;flex-wrap:wrap;gap:6px;max-width:52%;margin:4px 0 8px}
+.managed-welding-formats>span{padding:5px 9px;border:1px solid #74786a;border-radius:4px;background:#20251f;font-size:11px;font-weight:650;color:#fff}
+.managed-banner--welding .managed-banner-content>.managed-welding-guidance{font-size:12px;line-height:1.4;margin:4px 0;color:#e4e8db}
+.managed-banner--welding .managed-banner-content>.managed-store-only{color:#ffe05e;font-weight:700}
+@media(max-width:700px){
+ .managed-banner--rain picture{width:min(78%,340px);height:calc(100% - 130px);overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 22%)}
+ .managed-banner--rain picture img{transform:scale(1.18);transform-origin:72% 45%;-webkit-mask-image:none;mask-image:none}
+ .managed-banner--rain picture::after{content:'';position:absolute;inset:auto 0 0;height:42px;background:linear-gradient(transparent,#171a16);pointer-events:none}
+ .managed-banner--rain .managed-banner-content{display:flex;flex-direction:column;align-items:flex-start;height:100%;min-height:430px;padding:20px 20px 18px}
+ .managed-banner--rain .managed-banner-content>.eyebrow{max-width:100%}
+ .managed-banner--rain .managed-banner-content h1,.managed-banner--rain .managed-banner-content h2{font-size:clamp(26px,7.1vw,34px);line-height:1.05;max-width:43%;min-height:0;margin:16px 0}
+ .managed-banner--rain .managed-banner-content>p:not(.managed-note){max-width:100%;font-size:12px;line-height:1.5;margin:auto 0 0;padding-top:16px}
+ .managed-banner--rain picture{height:290px}
+ .managed-rain-information{width:100%;max-width:100%;margin:auto 0 0;padding-top:14px;background:linear-gradient(transparent,#171a16 22px)}
+ .managed-rain-brands{font-size:11px;margin-bottom:8px}
+ .managed-rain-options{gap:7px}
+ .managed-rain-options>div{padding:2px 7px}
+ .managed-rain-options dt{font-size:11px}
+ .managed-rain-options dd{font-size:10px;line-height:1.5}
+ .managed-rain-guidance{font-size:10px;margin:8px 0 0}
+ .managed-banner--rain .managed-banner-content .button{flex-shrink:0;margin:12px 0 8px}
+ .managed-banner--rain .managed-banner-content .managed-note{max-width:100%;font-size:10px;line-height:1.5;margin:0}
+ .managed-banner--welding picture{width:min(70%,420px);height:290px;mask-image:linear-gradient(90deg,transparent,#000 28%)}
+ .managed-banner--welding .managed-banner-content{display:flex;flex-direction:column;align-items:flex-start;min-height:430px;height:100%;padding:20px 20px 18px}
+ .managed-banner--welding .managed-banner-content>.eyebrow{max-width:100%}
+ .managed-banner--welding .managed-banner-content h1,.managed-banner--welding .managed-banner-content h2{max-width:43%;font-size:clamp(26px,7.1vw,34px);min-height:0;line-height:1.05;margin:16px 0}
+ .managed-banner--welding .managed-banner-content>.managed-welding-specification{max-width:48%;font-size:11px;margin:0 0 14px}
+ .managed-banner--welding .managed-welding-price{max-width:100%;margin:auto 0 8px;padding-top:12px;border-top:0;gap:2px 8px}
+ .managed-banner--welding .managed-welding-price strong{font-size:clamp(32px,9vw,40px)}
+ .managed-banner--welding .managed-welding-price small{font-size:9px}
+ .managed-banner--welding .managed-welding-price--sale{margin:auto 0 5px;padding-top:6px}
+ .managed-banner--welding:has(.managed-welding-price--sale) .managed-banner-content h1,.managed-banner--welding:has(.managed-welding-price--sale) .managed-banner-content h2{margin:10px 0}
+ .managed-banner--welding:has(.managed-welding-price--sale) .managed-banner-content>.managed-welding-specification{margin-bottom:6px}
+ .managed-welding-price--sale small{gap:6px}
+ .managed-welding-previous{font-size:18px}
+ .managed-welding-price .managed-welding-discount{font-size:15px;padding:5px 8px}
+ .managed-welding-deadline{font-size:10px}
+ .managed-banner--welding .managed-welding-formats{max-width:100%;margin:0 0 5px;gap:5px}
+ .managed-banner--welding .managed-welding-formats>span{font-size:10px;padding:4px 7px}
+ .managed-banner--welding .managed-banner-content>.managed-welding-guidance{max-width:100%;font-size:10px;margin:0}
+ .managed-banner--welding .managed-banner-content>.managed-store-only{font-size:11px;line-height:1.5}
+ .managed-banner--welding .managed-banner-content .button{flex-shrink:0;margin:12px 0 8px}
+ .managed-banner--welding .managed-banner-content .managed-note{max-width:100%;font-size:10px;line-height:1.5;margin:0}
+}

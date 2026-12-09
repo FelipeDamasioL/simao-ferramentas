@@ -1,0 +1,7 @@
+import {promotionFor} from '../storefront/promotions.mjs';
+import {escapeHtml as esc,money} from '../storefront/ui.mjs';
+import {icon} from '../storefront/icons.mjs';
+export function promotionHero(products){
+ const p=products.find(p=>!p.pricesHidden&&promotionFor(p));if(!p)return '';
+ return `<section class="promotion-wrap" aria-labelledby="promotion-title"><div class="promotion-hero"><a class="promotion-photo" href="/produto/${esc(p.id)}/" aria-label="Ver a oferta da ${esc(p.name)}"><img src="/assets/hero-betoneira-csm.png" alt="${esc(p.name)}" width="1881" height="836" fetchpriority="high"></a><div class="promotion-shade" aria-hidden="true"></div><div class="promotion-copy"><div class="promotion-heading"><span class="promotion-kicker">QUEM FAZ, ESCOLHE SIMÃO.</span><h1 id="promotion-title">Betoneira CSM<span>400 litros.</span></h1><p class="promotion-model">Max · 1 traço · 220 V</p></div><div class="promotion-offer"><p class="promotion-price"><span>OFERTA EM DESTAQUE</span><strong>${money(p.price)}</strong><small>por unidade</small></p><div class="promotion-terms"><p class="promotion-payment">À vista, somente em:</p><ul class="promotion-methods" aria-label="Formas de pagamento da promoção"><li>Dinheiro</li><li>Pix</li><li>Transferência bancária</li></ul></div><a class="button primary promotion-cta" href="/produto/${esc(p.id)}/">Quero essa oferta ${icon('arrow')}</a><p class="promotion-note">Entrega somente em Araguaína. Consulte as condições com a equipe.</p></div></div></div></section>`;
+}

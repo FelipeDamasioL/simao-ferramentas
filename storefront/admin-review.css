@@ -1,0 +1,20 @@
+.review-sectors-panel{background:#fff;border:1px solid #d8dccf;border-radius:12px;padding:24px;margin-bottom:24px;scroll-margin-top:20px}
+.review-sectors-heading h2{font-family:var(--font);font-size:22px;line-height:1.4;margin:0 0 7px;color:#20251c}
+.review-sectors-heading p{font-size:14px;line-height:1.6;color:#414937;margin:0 0 20px}
+.review-sectors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.review-sector{display:flex;flex-direction:column;align-items:flex-start;gap:12px;text-align:left;padding:17px;border:1px solid #d5dbc8;border-radius:9px;background:#f7f8f2;color:#26301e;min-width:0;font-family:var(--font)}
+.review-sector span{font-size:14px;line-height:1.5;font-weight:650}
+.review-sector strong{font-size:25px;line-height:1.2}
+.review-sector[aria-pressed=true]{background:#ffdf3f;border-color:#927600;box-shadow:inset 0 0 0 1px #927600;color:#181b17}
+.review-sector:hover{border-color:#927600}
+.review-sector:focus-visible,.review-filters select:focus-visible{outline:3px solid #6a5700;outline-offset:3px}
+.review-filters{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:22px}
+.review-filters label{display:flex;flex:1;min-width:190px;flex-direction:column;gap:8px;font-size:14px;font-weight:650;color:#26301e}
+.review-filters select{width:100%;max-width:100%;min-height:44px;border:1px solid #aab39b;border-radius:6px;padding:10px;background:#fff;color:#252a21;font:inherit;font-size:14px;font-weight:500}
+.review-filters button{font-size:13px;min-height:44px}
+.review-category-heading th{font-family:var(--font);font-size:15px;letter-spacing:0;color:#262d1d;background:#fff5c3;padding:16px 20px;border-top:1px solid #dfcb72;border-bottom:1px solid #e9dcad;white-space:normal}
+.review-category-heading span{display:inline-block;margin-left:12px;font-size:12px;font-weight:500;color:#4b4c2f}
+.review-badges{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0}
+.review-badges .review-badge{margin:0;line-height:1.5;color:#62420b}
+@media(max-width:1100px){.review-sectors{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.review-sectors-panel{padding:18px}.review-sectors{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.review-sector{padding:13px}.review-filters{gap:14px}.review-filters label{min-width:100%;width:100%}.review-filters select{font-size:16px}.review-filters button{width:100%}.review-sectors-heading h2{font-size:20px}}

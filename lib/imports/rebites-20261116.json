@@ -1,0 +1,75 @@
+{
+  "id": "portfolio-demo-rebites",
+  "category": {
+    "name": "Rebites",
+    "description": "Exemplos fictícios para demonstrar e testar o importador."
+  },
+  "products": [
+    {
+      "product": {
+        "sku": "DEMO-REBITES-001",
+        "name": "Rebite de demonstração 1",
+        "brand": "",
+        "category": "rebites",
+        "unit": "Unidade",
+        "saleUnit": "unit",
+        "description": "Produto fictício de demonstração. Preço e saldo sintéticos; não representam o estoque da empresa.",
+        "priceCents": 100,
+        "comparePriceCents": 0,
+        "stock": 11,
+        "active": true,
+        "imageIllustrative": true,
+        "reviewNotes": "Exemplo público de portfólio, sem dados comerciais reais.",
+        "imageUrl": "/assets/product-placeholder.svg"
+      },
+      "imageAsset": "/assets/rebites-lote-20261116/natural.png",
+      "source": {
+        "kind": "synthetic-portfolio-fixture"
+      }
+    },
+    {
+      "product": {
+        "sku": "DEMO-REBITES-002",
+        "name": "Rebite de demonstração 2",
+        "brand": "",
+        "category": "rebites",
+        "unit": "Unidade",
+        "saleUnit": "unit",
+        "description": "Produto fictício de demonstração. Preço e saldo sintéticos; não representam o estoque da empresa.",
+        "priceCents": 200,
+        "comparePriceCents": 0,
+        "stock": 12,
+        "active": true,
+        "imageIllustrative": true,
+        "reviewNotes": "Exemplo público de portfólio, sem dados comerciais reais.",
+        "imageUrl": "/assets/product-placeholder.svg"
+      },
+      "imageAsset": "/assets/rebites-lote-20261116/natural.png",
+      "source": {
+        "kind": "synthetic-portfolio-fixture"
+      }
+    },
+    {
+      "product": {
+        "sku": "DEMO-REBITES-003",
+        "name": "Rebite de demonstração 3",
+        "brand": "",
+        "category": "rebites",
+        "unit": "Unidade",
+        "saleUnit": "unit",
+        "description": "Produto fictício de demonstração. Preço e saldo sintéticos; não representam o estoque da empresa.",
+        "priceCents": 300,
+        "comparePriceCents": 0,
+        "stock": 13,
+        "active": true,
+        "imageIllustrative": true,
+        "reviewNotes": "Exemplo público de portfólio, sem dados comerciais reais.",
+        "imageUrl": "/assets/product-placeholder.svg"
+      },
+      "imageAsset": "/assets/rebites-lote-20261116/natural.png",
+      "source": {
+        "kind": "synthetic-portfolio-fixture"
+      }
+    }
+  ]
+}

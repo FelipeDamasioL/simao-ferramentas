@@ -1,0 +1,57 @@
+.site-footer{background:#20211e;color:#c6c9be;border-top:4px solid var(--yellow)}
+.site-footer .footer-main{grid-template-columns:1fr 1.6fr .85fr;gap:60px;padding-top:36px;padding-bottom:34px;align-items:start}
+.site-footer .footer-brand img{width:152px;height:102px}
+.site-footer .footer-brand p{font-size:12px;line-height:1.8;margin-top:13px;color:#b6bbae}
+.site-footer .footer-main h3{font-size:14px;font-weight:700;margin:10px 0 18px;color:#fff}
+.site-footer .footer-category-links{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.site-footer .footer-category-links a,.site-footer .footer-support nav a{display:block;font-size:12px;line-height:1.5;padding:7px 0;color:#c6c9be;overflow-wrap:anywhere}
+.site-footer .footer-main nav a:hover{color:var(--yellow)}
+.site-footer .footer-main .footer-all-products{display:inline-flex;align-items:center;gap:10px;color:var(--yellow);font-size:12px;font-weight:700;margin:14px 0 0;padding:6px 0}
+.site-footer .footer-all-products .icon{width:16px;height:16px}
+.site-footer .footer-stores{padding-top:27px;padding-bottom:32px;border-top:1px solid #414338}
+.site-footer .footer-stores>h2{font-family:var(--display);font-size:27px;font-weight:600;color:#fff;margin-bottom:20px}
+.site-footer .store-locations{gap:20px}
+.site-footer .store-location{background:#292b25;border:1px solid #424538;border-radius:10px;padding:22px;gap:16px}
+.site-footer .store-location-icon{width:40px;height:40px;flex-basis:40px;background:#333629;border-color:#565a3b}
+.site-footer .store-location>div{flex:1}
+.site-footer .store-location h3{font-size:15px;line-height:1.5;margin:0 0 9px}
+.site-footer .store-location h3>span{display:none}
+.site-footer .store-location address{font-size:12px;line-height:1.8;color:#bfc5b6}
+.site-footer .store-whatsapp-link{width:fit-content;margin-top:16px;min-height:44px;padding:10px 13px}
+.site-footer .store-whatsapp-link strong{display:none}
+.site-footer .store-whatsapp-link small{font-size:12px;font-weight:650}
+.site-footer .store-whatsapp-link>.icon:last-child{margin-left:6px}
+.site-footer .store-map-link{display:flex;width:fit-content;margin-top:9px;font-size:11px;min-height:28px}
+.site-footer .footer-bottom{justify-content:flex-start;flex-wrap:wrap;gap:8px 22px;border-color:#414338;padding-top:18px;padding-bottom:20px;color:#b2b8a7;font-size:11px;line-height:1.7}
+.site-footer .footer-bottom>span:last-child{margin-left:auto}
+.site-footer .footer-cnpj{display:inline;color:#c6c9be;margin:0}
+.site-footer a:focus-visible{outline:2px solid var(--yellow);outline-offset:4px;border-radius:3px}
+
+@media(max-width:900px){
+  .site-footer .footer-main{grid-template-columns:.8fr 1.4fr;gap:28px 40px}
+  .site-footer .footer-support{grid-column:1/-1}
+  .site-footer .footer-support h3{margin-top:0;margin-bottom:8px}
+  .site-footer .footer-support nav{display:flex;gap:28px;flex-wrap:wrap}
+  .site-footer .store-location{padding:20px;flex-direction:column;gap:14px}
+  .site-footer .store-location>div{width:100%}
+  .site-footer .footer-bottom>span:last-child{margin-left:0;flex-basis:100%}
+}
+@media(max-width:560px){
+  .site-footer .footer-main{grid-template-columns:1fr;gap:24px;padding-top:25px;padding-bottom:27px}
+  .site-footer .footer-brand{grid-column:auto;display:flex;justify-content:flex-start;align-items:center;gap:20px}
+  .site-footer .footer-brand>a{flex-shrink:0}
+  .site-footer .footer-brand img{width:116px;height:78px}
+  .site-footer .footer-brand p{margin:0;font-size:11px}
+  .site-footer .footer-main h3{margin-top:0;margin-bottom:12px}
+  .site-footer .footer-category-links{gap:0 18px}
+  .site-footer .footer-category-links a,.site-footer .footer-support nav a{font-size:12px;min-height:38px;display:flex;align-items:center}
+  .site-footer .footer-support{grid-column:auto}
+  .site-footer .footer-support nav{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  .site-footer .store-locations{grid-template-columns:1fr;gap:14px}
+  .site-footer .store-location{padding:19px 16px;flex-direction:row;gap:13px}
+  .site-footer .store-location-icon{width:32px;height:32px;flex-basis:32px}
+  .site-footer .store-location h3{font-size:14px}
+  .site-footer .store-whatsapp-link{padding:10px}
+  .site-footer .store-whatsapp-link small{font-size:11px}
+  .site-footer .footer-bottom{align-items:flex-start;gap:5px;font-size:10px}
+}

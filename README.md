@@ -1,4 +1,8 @@
-# Simão Ferramentas
+# Simão Ferramentas · Portfólio
+
+**Desenvolvimento: Felipe Damasio Lima Varjão**
+
+[Visitar o site em produção](https://simaoferramentas.com.br/) · [Falar sobre um projeto](https://wa.me/5563992971179)
 
 Código do site [simaoferramentas.com.br](https://simaoferramentas.com.br), desenvolvido por **Felipe Damasio Lima Varjão**.
 
@@ -15,6 +19,8 @@ Código do site [simaoferramentas.com.br](https://simaoferramentas.com.br), dese
 ## Tecnologia
 
 JavaScript/TypeScript, React, Vinext/Vite, Cloudflare Workers, Drizzle, banco D1 e armazenamento de imagens R2. A publicação atual é gerenciada pelo Sites.
+
+O objetivo deste repositório é apresentar a implementação técnica. Marcas e imagens de produtos mantêm seus respectivos titulares; sua presença aqui não concede autorização de reutilização comercial.
 
 ## Executar localmente
 
@@ -54,11 +60,13 @@ Os bindings `DB` (D1) e `BUCKET` (R2) são declarados em `.openai/hosting.json`.
 
 Configure as variáveis no ambiente de hospedagem ou em `.dev.vars` local, ignorado pelo Git. O código utiliza `MASTER_USER_ID`, `MASTER_LOGIN`, `MASTER_PASSWORD_HASH`, `MASTER_EMAIL`, `AUTH_RATE_SECRET`, `RESEND_API_KEY`, `MAIL_FROM`, `SITE_ORIGIN` e `SUPERFRETE_CONFIG_KEY`. Nunca coloque valores reais no repositório.
 
-A chave SuperFrete é configurada pelo painel master e armazenada criptografada no banco. As variáveis e credenciais de produção não fazem parte desta exportação. Não reutilize os exemplos dos testes como credenciais reais.
+O token SuperFrete é configurado pelo painel master e armazenada criptografada no banco. As variáveis e credenciais de produção não fazem parte desta exportação. Não reutilize os exemplos dos testes como credenciais reais.
 
 ## Conteúdo da exportação
 
-Este repositório começa com uma cópia do código atualmente publicado, sem o histórico antigo de desenvolvimento. Inclui arquivos-fonte, testes, migrações de estrutura, recursos visuais e lotes de produtos usados por importadores administrativos. Por isso, mantenha o repositório **privado**.
+Esta é a versão pública de portfólio do projeto, baseada no código publicado em 09/12/2026. Inclui arquivos-fonte, testes, migrações de estrutura, recursos visuais e a assinatura do desenvolvedor.
+
+Os lotes administrativos de rebites, abraçadeiras e embalagens foram substituídos por **exemplos fictícios**. Preços, saldos e identificadores desses exemplos não representam o estoque da empresa e não devem ser usados em vendas ou cotações reais. O histórico privado de desenvolvimento não foi enviado.
 
 Não contém o banco de clientes, hashes reais de senhas, sessões, tokens, backups de produção, dependências instaladas ou arquivos de compilação. As fotos de produtos armazenadas em R2 precisam de um backup separado; este repositório não é uma cópia integral da hospedagem.
 

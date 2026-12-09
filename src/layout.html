@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <!--
+    DESENVOLVIMENTO DO SITE
+    Felipe Damasio Lima Varjão
+
+    Gostou deste site? Quer um para o seu negócio? Fale comigo:
+    E-mail: felipedamasio697@gmail.com
+    WhatsApp: (63) 99297-1179
+    https://wa.me/5563992971179
+  -->
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#20211e">
+  <meta name="description" content="Simão Ferramentas. Ferramentas e fixação para tirar seus projetos do papel. Conheça a primeira proposta visual da nossa loja.">
+  <title>{{TITLE}} | Simão Ferramentas</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/marketing.css">
+  <link rel="stylesheet" href="/navigation.css">
+  <link rel="stylesheet" href="/pages.css">
+  <link rel="stylesheet" href="/account-panel.css">
+  <link rel="stylesheet" href="/customer.css">
+  <link rel="stylesheet" href="/header.css">
+  <link rel="stylesheet" href="/footer.css">
+  <link rel="stylesheet" href="/store-theme.css">
+  <link rel="stylesheet" href="/shopping.css">
+  <link rel="stylesheet" href="/measurement-help.css">
+  <link rel="stylesheet" href="/cart.css">
+  <link rel="stylesheet" href="/promotion.css">
+  <link rel="stylesheet" href="/product-detail.css">
+  <link rel="stylesheet" href="/toolbox-detail.css">
+  <link rel="stylesheet" href="/department-directory.css">
+  <link rel="stylesheet" href="/department-menu.css">
+  <script type="module" src="/storefront.js?v=signature-20261209"></script>
+<link rel="stylesheet" href="/shipping.css"></head>
+<body data-page="{{PAGE}}" data-category="{{CATEGORY}}" data-product="{{PRODUCT}}">
+  <a href="#conteudo" class="skip-link">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand" href="/" aria-label="Simão Ferramentas, início"><img src="/assets/simao-ferramentas-sem-fundo.png" alt="Simão Ferramentas" width="150" height="100"></a>
+      <form id="search-form" action="/buscar/" method="get" class="search" role="search"><input type="search" id="search" name="q" placeholder="Buscar produto, marca ou código" aria-label="Buscar por produto, marca ou código" maxlength="200" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-suggestions"><button type="submit" aria-label="Buscar"><i data-icon="search"></i></button><div class="search-popup" id="search-popup" hidden><p class="suggestion-heading">PRODUTOS ENCONTRADOS</p><div id="search-suggestions" role="listbox" aria-label="Sugestões de produtos"></div><a id="search-all" class="search-all" href="/buscar/">Ver todos os resultados <i data-icon="arrow"></i></a></div><span class="sr-only" id="search-status" role="status" aria-live="polite"></span></form>
+      <button type="button" class="account header-button" popovertarget="login-panel" aria-label="Minha conta" aria-haspopup="dialog" aria-controls="login-panel" aria-expanded="false"><span class="header-icon account-icon"><i data-icon="profile-outline"></i></span><span class="header-label"><small>Seu espaço na Simão</small><strong>Minha conta</strong></span><i data-icon="chevron"></i></button>
+      <a class="header-button bag-button header-contact" href="/atendimento/" aria-label="Fale conosco pelo WhatsApp"><span class="header-icon"><i data-icon="support-outline"></i></span><span class="header-label bag-label"><small>WhatsApp das lojas</small><strong>Fale conosco</strong></span></a>
+      <a class="header-button quote-cart-link" href="/carrinho/" aria-label="Carrinho de orçamento"><span class="header-icon"><i data-icon="cart-outline"></i><span class="cart-counter">0</span></span><span class="sr-only">Carrinho de orçamento</span></a>
+    </div>
+    <nav class="navigation" aria-label="Navegação principal"><div class="container nav-inner"><a class="departments" href="/departamentos/" data-action="menu" aria-haspopup="dialog" aria-controls="menu-dialog" aria-expanded="false"><span class="menu-glyph" aria-hidden="true"><span></span><span></span><span></span></span><span>Explorar departamentos</span><i data-icon="chevron"></i></a></div></nav>
+  </header>
+  <main id="conteudo" tabindex="-1">{{CONTENT}}</main>
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a href="/" aria-label="Simão Ferramentas, início"><img src="/assets/simao-ferramentas-sem-fundo.png" alt="Simão Ferramentas" width="160" height="107"></a><p>Ferramentas, fixação e soldagem.<br>Duas lojas em Araguaína.</p></div>
+      <div class="footer-departments"><h3>Explore a loja</h3><nav class="footer-category-links" aria-label="Categorias em destaque">{{CATEGORY_FOOTER}}</nav><a class="footer-all-products" href="/produtos/">Ver todos os produtos <i data-icon="arrow"></i></a></div>
+      <div class="footer-support"><h3>Como podemos ajudar?</h3><nav aria-label="Atendimento e conta"><a href="/atendimento/">Fale conosco</a><button type="button" class="measure-reopen" data-open-measure-help hidden>Conversar com a Babi</button><a href="/minha-conta/">Minha conta</a><a href="/favoritos/">Meus favoritos</a><a href="/sobre/">Conheça a loja</a></nav></div>
+    </div>
+    {{BUSINESS_FOOTER}}
+    <div class="container footer-bottom"><span>© 2026 Simão Ferramentas</span><span class="footer-cnpj">CNPJ: {{CNPJ}}</span><span>Atendimento nas lojas e pelo WhatsApp.</span></div>
+  </footer>
+  <dialog id="menu-dialog" class="menu-drawer" aria-labelledby="menu-title">
+    <div class="menu-masthead"><div><span class="eyebrow">SIMÃO FERRAMENTAS</span><h2 id="menu-title">O que você procura?</h2></div><button type="button" data-menu-close class="icon-button" aria-label="Fechar menu" autofocus><i data-icon="close"></i></button></div>
+    <div class="menu-content">{{CATEGORY_MENU}}</div>
+  </dialog>
+  <section id="login-panel" class="login-panel" popover="auto" role="dialog" aria-labelledby="login-title" aria-describedby="login-description">
+    <div class="login-heading"><span class="login-avatar"><i data-icon="craftsman"></i></span><div><span class="login-eyebrow">MINHA CONTA</span><h2 id="login-title">Bom ter você aqui.</h2></div><button type="button" class="login-close" data-login-close aria-label="Fechar login" autofocus><i data-icon="close"></i></button></div>
+    <div class="login-body"><p id="login-description">Entre para acessar seu cadastro.</p><div id="login-guest">
+ <form id="login-form" method="post" action="/api/account/login">
+ <div class="login-field"><label for="login-identifier">E-mail ou usuário</label><input id="login-identifier" name="identifier" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Digite seu e-mail ou usuário" required maxlength="254"></div>
+ <div class="login-field"><div class="login-label-row"><label for="login-password">Senha</label><a class="login-text-button" href="/recuperar-senha/">Esqueci minha senha</a></div><div class="login-password-wrap"><input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Digite sua senha" required maxlength="128"><button type="button" data-toggle-password aria-label="Mostrar senha" aria-pressed="false"><i data-icon="eye"></i></button></div></div>
+ <button type="submit" class="button primary login-submit"><span>Entrar na minha conta</span><i data-icon="arrow"></i></button><p id="login-feedback" class="login-feedback" role="status" aria-live="polite" hidden></p></form>
+ <a class="login-text-button" href="/desbloquear-conta/">Minha conta está bloqueada</a><p class="login-switch">Ainda não tem conta? <a href="/criar-conta/">Criar conta</a></p></div><div id="login-signed" class="login-signed" hidden><p id="login-signed-name"></p><a class="button primary" id="login-account-link" href="/minha-conta/">Acessar minha conta</a><button type="button" id="login-logout">Sair da conta</button><p id="logout-feedback" class="login-feedback" hidden role="status"></p></div></div>
+ <div class="login-quick-links"><a href="/favoritos/"><i data-icon="heart"></i>Meus favoritos</a><a href="/atendimento/"><i data-icon="chat"></i>Preciso de ajuda</a></div>
+  </section>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+

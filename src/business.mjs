@@ -1,0 +1,12 @@
+import {escapeHtml} from '../storefront/ui.mjs';
+import {icon} from '../storefront/icons.mjs';
+import {storeContacts,whatsappButton} from '../storefront/store-contact.mjs';
+import {contactUrl} from '../storefront/products.mjs';
+
+export const cnpj='11.944.835/0001-16';
+export const stores=[
+ {name:'Loja 1',street:'Av. Cônego João Lima, 22',district:'Entrocamento',city:'Araguaína - TO',zip:'77818-842',map:'https://maps.google.com/maps?vet=10CAAQoqAOahcKEwiwiY-jtd2XAxUAAAAAHQAAAAAQBQ..i&udm&fvr=1&pvq=Cg0vZy8xMWM4MGR3ejAzIhgKElNpbcOjbyBGZXJyYW1lbnRhcxACGAOJAYRdOyPZuHRS&lqi=ChJTaW3Do28gRmVycmFtZW50YXNIg_C3hqCrgIAIWhwQABABGAAYASISc2ltw6NvIGZlcnJhbWVudGFzkgEOaGFyZHdhcmVfc3RvcmWaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjE0U0ZGc1RrZGtiVnBVV1RKV1ZGWlhWbVpNVkVaM1ZUTndiRlJzUlJBQvoBBAgAEDM&cs=1&um=1&ie=UTF-8&fb=1&gl=br&sa=X&ftid=0x92d90d7500b8599d:0x5274b8d9233b5d84'},
+ {name:'Loja 2',street:'Loteamento - Rua das Gaivotas, 163',district:'Pedro Borges',city:'Araguaína - TO',zip:'77823-666',map:'https://maps.google.com/maps?vet=10CAAQoqAOahcKEwiwiY-jtd2XAxUAAAAAHQAAAAAQEQ..i&udm&fvr=1&pvq=Cg0vZy8xMWNwbXh4ZDVtIhgKElNpbcOjbyBGZXJyYW1lbnRhcxACGAOJAc-3K2crQ4Ix&lqi=ChJTaW3Do28gRmVycmFtZW50YXNIs-G4vtargIAIWhwQABABGAAYASISc2ltw6NvIGZlcnJhbWVudGFzkgEKdG9vbF9zdG9yZZoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VSd2FGOWxPRU5CRUFF-gEECAAQMA&cs=1&um=1&ie=UTF-8&fb=1&gl=br&sa=X&ftid=0x92d90d711373bb07:0x3182432b672bb7cf'}
+].map((store,index)=>({...store,...storeContacts[index]}));
+export function storeLocations(product=null){return stores.map(store=>`<article class="store-location"><span class="store-location-icon">${icon('pin')}</span><div><h3>${store.name} <span>Simão Ferramentas</span></h3><address>${escapeHtml(store.street)}<br>${store.district} · ${store.city}<br>CEP ${store.zip}</address>${whatsappButton(store,product)}<a class="store-map-link" href="${escapeHtml(store.map)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir mapa da ${store.name} da Simão Ferramentas (nova aba)">Abrir no mapa ${icon('arrow')}</a></div></article>`).join('');}
+export function applyBusinessDetails(html,product=null){const result=html.replace('{{BUSINESS_FOOTER}}',`<section class="container footer-stores" aria-labelledby="footer-stores-title"><h2 id="footer-stores-title">Nossas lojas em Araguaína</h2><div class="store-locations">${storeLocations(product)}</div></section>`).replaceAll('{{CNPJ}}',cnpj);return product?result.replaceAll('href="/atendimento/"',`href="${contactUrl(product.id)}"`):result;}
