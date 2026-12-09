@@ -2,7 +2,7 @@
 
 ## Infraestrutura
 
-O projeto declara um banco Cloudflare D1 gerenciado pelo Sites, com o nome lógico `DB` em `.openai/hosting.json`. A publicação provisiona o recurso e o conecta ao servidor. O banco hospedado é independente do banco de desenvolvimento local.
+O projeto declara um banco Cloudflare D1 gerenciado pelo Sites, com o nome lógico `DB` em `config/hosting.json`. A compilação prepara a configuração e as migrações no formato esperado pela hospedagem. O banco hospedado é independente do banco de desenvolvimento local.
 
 O banco possui catálogo, histórico, contas de clientes, sessões, marketing, orçamentos e tabelas de segurança do master, declaradas em `db/schema.ts`. As migrações criam apenas a estrutura, sem dados. Fotos enviadas pelo painel ficam no armazenamento R2, pelo binding `BUCKET`. Recursos locais e hospedados são independentes.
 

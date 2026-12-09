@@ -56,7 +56,7 @@ Os testes usam dados fictícios. Consulte [DATABASE.md](DATABASE.md) para esquem
 
 ## Configuração e segredos
 
-Os bindings `DB` (D1) e `BUCKET` (R2) são declarados em `.openai/hosting.json`. Preserve essa configuração ao continuar o mesmo projeto no Sites. Uma hospedagem diferente exige provisionar e configurar os recursos correspondentes.
+Os bindings `DB` (D1) e `BUCKET` (R2) são declarados em `config/hosting.json`. A compilação copia essa configuração e as migrações para o formato esperado pela hospedagem. Uma hospedagem diferente exige provisionar e configurar os recursos correspondentes.
 
 Configure as variáveis no ambiente de hospedagem ou em `.dev.vars` local, ignorado pelo Git. O código utiliza `MASTER_USER_ID`, `MASTER_LOGIN`, `MASTER_PASSWORD_HASH`, `MASTER_EMAIL`, `AUTH_RATE_SECRET`, `RESEND_API_KEY`, `MAIL_FROM`, `SITE_ORIGIN` e `SUPERFRETE_CONFIG_KEY`. Nunca coloque valores reais no repositório.
 
