@@ -1,0 +1,73 @@
+# Simão Ferramentas
+
+Código do site [simaoferramentas.com.br](https://simaoferramentas.com.br), desenvolvido por **Felipe Damasio Lima Varjão**.
+
+## O que está implementado
+
+- Catálogo com busca, departamentos, marcas, fotos, estoque e páginas de produto.
+- Carrinho de orçamento com quantidades, seleção de loja e envio pelo WhatsApp.
+- Contas de clientes, favoritos, cupons e promoções.
+- Painel master para produtos, clientes, banners, descontos e histórico.
+- Confirmação do acesso master por código de e-mail e bloqueio após tentativas de login.
+- Babi com recomendações baseadas no catálogo e regras locais.
+- Cotação de frete SuperFrete com embalagens cadastradas e tratamento de itens sob consulta.
+
+## Tecnologia
+
+JavaScript/TypeScript, React, Vinext/Vite, Cloudflare Workers, Drizzle, banco D1 e armazenamento de imagens R2. A publicação atual é gerenciada pelo Sites.
+
+## Executar localmente
+
+Use Node.js **22.13 ou superior** e npm.
+
+```sh
+npm ci
+npm run dev
+```
+
+Abra a URL exibida no terminal. Para compilar:
+
+```sh
+npm run build
+```
+
+Para a prévia estática da vitrine:
+
+```sh
+node build-pages.mjs
+node preview.mjs
+```
+
+A prévia estática não substitui o servidor com banco. O catálogo real, as contas e as imagens enviadas pelo master permanecem nos serviços da hospedagem. Um checkout novo não contém esses dados.
+
+## Testes
+
+```sh
+node --test tests/*.test.mjs
+```
+
+Os testes usam dados fictícios. Consulte [DATABASE.md](DATABASE.md) para esquema, migrações, proteção e backup.
+
+## Configuração e segredos
+
+Os bindings `DB` (D1) e `BUCKET` (R2) são declarados em `.openai/hosting.json`. Preserve essa configuração ao continuar o mesmo projeto no Sites. Uma hospedagem diferente exige provisionar e configurar os recursos correspondentes.
+
+Configure as variáveis no ambiente de hospedagem ou em `.dev.vars` local, ignorado pelo Git. O código utiliza `MASTER_USER_ID`, `MASTER_LOGIN`, `MASTER_PASSWORD_HASH`, `MASTER_EMAIL`, `AUTH_RATE_SECRET`, `RESEND_API_KEY`, `MAIL_FROM`, `SITE_ORIGIN` e `SUPERFRETE_CONFIG_KEY`. Nunca coloque valores reais no repositório.
+
+A chave SuperFrete é configurada pelo painel master e armazenada criptografada no banco. As variáveis e credenciais de produção não fazem parte desta exportação. Não reutilize os exemplos dos testes como credenciais reais.
+
+## Conteúdo da exportação
+
+Este repositório começa com uma cópia do código atualmente publicado, sem o histórico antigo de desenvolvimento. Inclui arquivos-fonte, testes, migrações de estrutura, recursos visuais e lotes de produtos usados por importadores administrativos. Por isso, mantenha o repositório **privado**.
+
+Não contém o banco de clientes, hashes reais de senhas, sessões, tokens, backups de produção, dependências instaladas ou arquivos de compilação. As fotos de produtos armazenadas em R2 precisam de um backup separado; este repositório não é uma cópia integral da hospedagem.
+
+O GitHub serve para versionar o código. Esta exportação não muda a hospedagem atual nem ativa publicação automática a cada push.
+
+## Contato do desenvolvedor
+
+**Felipe Damasio Lima Varjão**  
+E-mail: [felipedamasio697@gmail.com](mailto:felipedamasio697@gmail.com)  
+WhatsApp: [(63) 99297-1179](https://wa.me/5563992971179)
+
+Gostou deste site? Quer um para o seu negócio? Fale comigo.
