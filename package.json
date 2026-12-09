@@ -1,5 +1,16 @@
 {
   "name": "simao-ferramentas",
+  "description": "Catálogo, orçamentos e gestão da loja Simão Ferramentas.",
+  "author": {
+    "name": "Felipe Damasio Lima Varjão",
+    "email": "felipedamasio697@gmail.com",
+    "url": "https://github.com/FelipeDamasioL"
+  },
+  "homepage": "https://simaoferramentas.com.br/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FelipeDamasioL/simao-ferramentas.git"
+  },
   "version": "0.1.0",
   "private": true,
   "engines": {

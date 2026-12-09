@@ -13,7 +13,7 @@ for(const page of pages){
   if(url.startsWith('#')){assert.equal(url,'#conteudo');continue;}
   if(!url.startsWith('/'))continue;
   const pathname=url.split(/[?#]/)[0];
-  if(pathname==='/signin-with-chatgpt'){checked++;continue;} // Platform authentication route in app/chatgpt-auth.ts.
+  if(pathname==='/signin-with-chatgpt'){checked++;continue;} // Authentication endpoint provided by the hosting platform.
   const target=path.join('storefront',pathname.endsWith('/')?pathname+'index.html':pathname);
   const frameworkRoute=path.join('app',pathname,'route.ts');
   assert(fs.existsSync(target)||fs.existsSync(frameworkRoute),`${page.path} contains missing target ${url}`);checked++;

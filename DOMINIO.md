@@ -1,17 +1,14 @@
-# Domínio da loja
+# Domínio e publicação
 
-Em 26/10/2026, o proprietário autorizou substituir a hospedagem anterior pela loja privada do Sites. Os registros foram salvos na zona do Registro.br, preservando os servidores DNS e o TXT de verificação da Shopify.
+O endereço em produção é [simaoferramentas.com.br](https://simaoferramentas.com.br/).
 
-Configuração enviada pelo Sites:
+Este repositório apresenta o código do projeto. Clonar ou atualizar o repositório não altera a hospedagem nem os registros DNS da loja.
 
-| Nome | Tipo | Destino |
-| --- | --- | --- |
-| simaoferramentas.com.br | A | 162.159.143.30 |
-| simaoferramentas.com.br | A | 172.66.3.26 |
-| www.simaoferramentas.com.br | CNAME | custom-domains.chatgpt.site |
+## Publicar em outro ambiente
 
-Também foram cadastrados os TXT de propriedade `_openai-site-verification` e `_cf-custom-hostname` retornados pelo Sites para cada endereço. Consultar os valores atuais no gerenciador de domínios do Sites antes de qualquer alteração futura.
+1. Configure os recursos de banco D1 e armazenamento R2 descritos em [DATABASE.md](DATABASE.md).
+2. Cadastre as variáveis de ambiente indicadas no [README.md](README.md).
+3. Configure o domínio, o certificado HTTPS e os registros DNS conforme as instruções do provedor escolhido.
+4. Valide a vitrine, o carrinho, a autenticação e o painel antes de direcionar o domínio.
 
-Configuração anterior, para referência de recuperação: A da raiz `23.227.38.65`; CNAME de `www` para `shops.myshopify.com`. Nameservers preservados: `b.sec.dns.br` e `c.sec.dns.br`.
-
-Após a vinculação, o proprietário autorizou abrir a loja para visitas em 26/10/2026. A vitrine está pública, com HTTPS; o painel administrativo continua restrito à conta master.
+Os registros DNS e verificações de propriedade são específicos de cada ambiente. Consulte os valores vigentes no painel da hospedagem antes de qualquer alteração. O repositório não contém credenciais de acesso ao domínio.

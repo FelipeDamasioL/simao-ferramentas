@@ -1,6 +1,6 @@
 # Babi — produtos, aplicações e medidas
 
-A Babi continua sem serviço externo de IA, sem API paga e sem aprendizado automático. O atendimento combina busca no catálogo, regras de intenção, referências técnicas conferidas e contexto em memória na página. Perguntas e histórico não são enviados a terceiros nem armazenados. O usuário optou por manter esta abordagem em 06/11/2026; horários, pagamento, frete, trocas e garantia devem ser encaminhados à equipe até que as regras sejam fornecidas.
+O atendimento da Babi combina busca no catálogo, regras de intenção, referências técnicas conferidas e contexto em memória na página. Perguntas e histórico não são enviados a terceiros nem armazenados. Dúvidas sobre horários, pagamento, frete, trocas e garantia são encaminhadas à equipe enquanto não houver regras cadastradas.
 
 Busca produtos ativos, não removidos, com saldo conhecido e positivo. Distingue fenda de Phillips pelo nome da ferramenta, sem confundir a categoria compartilhada, e aceita abreviações, variantes de escrita e perguntas de preço/estoque. As comparações exibem os dados cadastrados; preço oculto e notas administrativas nunca são usados. O índice de busca é reutilizado por objeto de produto e reconstruído quando o catálogo muda.
 
@@ -32,4 +32,4 @@ Referências consultadas em 04/11/2026:
 
 Conversão exata: 1 polegada = 25,4 mm. Exibição arredondada a seis casas. A fração próxima é arredondada em passos de 1/16 e mostra a diferença em mm. A ajuda não cobre todas as normas, tolerâncias, materiais, classes de resistência ou aplicação.
 
-Avatar: imagem fornecida pelo usuário, fundo removido pela ferramenta integrada de imagem. Arquivo público `storefront/assets/avatar-simao.png`, preservando canal alfa. Prompt: remover apenas fundo e contaminação das bordas; preservar personagem, pose, roupa, cores e logos; saída PNG transparente.
+Avatar: `storefront/assets/avatar-simao.png`, em PNG com canal alfa. Preserve a transparência, o personagem e a identidade visual ao atualizar o recurso.

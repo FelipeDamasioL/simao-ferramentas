@@ -1,28 +1,25 @@
-# Imagens da proposta visual
+# Recursos visuais
 
-Modo utilizado: ferramenta integrada de geração e edição de imagens.
+Os arquivos locais ficam em `storefront/assets/`. As imagens enviadas pelo painel administrativo ficam no armazenamento R2 e não fazem parte deste repositório.
 
-## Logo
+## Identidade visual
 
-Arquivo final: `storefront/assets/simao-ferramentas-sem-fundo.png`.
+- Logo: `simao-ferramentas-sem-fundo.png`, com fundo transparente.
+- Avatar da Babi: `avatar-simao.png`, com canal alfa.
+- Paleta principal: amarelo, grafite e branco.
 
-Prompt: remover somente o fundo branco da logo enviada pelo usuário, substituindo-o por transparência real; preservar as letras SIMÃO FERRAMENTAS, cores amarela e preta, perspectiva, proporções e volume; remover margens vazias excessivas, sem inserir textos ou elementos. Exportar PNG com canal alfa.
+Preserve as proporções da marca e evite fundos que prejudiquem a leitura. No avatar, mantenha a transparência para integração com os diferentes fundos da interface.
 
-## Banner principal
+## Banners e catálogo
 
-Arquivo final: `storefront/assets/hero-ferramentas.png`.
+`hero-ferramentas.png` é o recurso do banner inicial. Os banners das campanhas usam seus próprios recursos e conteúdo configurado na aplicação.
 
-Prompt: fotografia publicitária realista de uma furadeira amarela e preta sem marca, trena, brocas e parafusos sobre uma bancada de oficina em grafite. Ferramentas concentradas à direita, com espaço escuro à esquerda para o título da página. Iluminação quente lateral, metais detalhados, sem textos, marcas ou pessoas.
+`furadeira.png`, `parafusos.png`, `alicate.png` e `brocas.png` são imagens de referência visual. Não substituem a identificação do modelo vendido. Imagens ilustrativas devem continuar identificadas como tal na vitrine.
 
-## Catálogo
+## Manutenção
 
-Arquivos finais: `storefront/assets/furadeira.png`, `storefront/assets/parafusos.png`, `storefront/assets/alicate.png` e `storefront/assets/brocas.png`.
-
-Prompt comum: fotografia realista de catálogo, objeto completo centralizado, fundo branco, sombra suave, luz de estúdio, sem textos ou marcas.
-
-- Furadeira: furadeira sem fio amarela e preta, bateria preta, mandril metálico, vista de três quartos.
-- Parafusos: pequeno conjunto de parafusos sextavados de aço zincado e duas porcas, disposição diagonal.
-- Alicate: alicate universal com cabos amarelos e pretos e mordentes de aço polido, disposto na diagonal.
-- Brocas: estojo preto aberto, com detalhe amarelo, contendo brocas helicoidais de aço de tamanhos variados.
-
-Todos os produtos e preços desta versão são exemplos e estão identificados como ilustrativos na loja.
+- Mantenha os produtos inteiros no enquadramento e use fundos limpos nas miniaturas.
+- Confira a composição dos banners no celular e no computador.
+- Evite incorporar preços e condições comerciais nas fotos de catálogo.
+- Preserve os avisos de imagem ilustrativa quando aplicáveis.
+- Marcas e imagens de terceiros pertencem a seus respectivos titulares.

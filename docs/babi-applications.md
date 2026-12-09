@@ -1,6 +1,6 @@
 # Recomendações por aplicação — 24/11/2026
 
-A Babi permanece baseada em regras, sem modelo externo, aprendizado automático ou API de IA paga. O catálogo público completo é consultado no servidor; a resposta só inclui produtos ativos, não removidos e com saldo conhecido suficiente para a unidade de venda. O contexto é transitório e não autoriza compras nem modifica estoque.
+A Babi usa regras de intenção e referências técnicas para orientar a busca de produtos. O catálogo público completo é consultado no servidor; a resposta só inclui produtos ativos, não removidos e com saldo conhecido suficiente para a unidade de venda. O contexto é transitório e não autoriza compras nem modifica estoque.
 
 ## Colas e selantes
 

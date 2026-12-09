@@ -4,7 +4,7 @@
 
 [Visitar o site em produção](https://simaoferramentas.com.br/) · [Falar sobre um projeto](https://wa.me/5563992971179)
 
-Código do site [simaoferramentas.com.br](https://simaoferramentas.com.br), desenvolvido por **Felipe Damasio Lima Varjão**.
+Projeto de catálogo e atendimento digital para a Simão Ferramentas, desenvolvido por **Felipe Damasio Lima Varjão**. Reúne a vitrine de produtos, a montagem de orçamentos e a gestão da loja em uma aplicação responsiva.
 
 ## O que está implementado
 
@@ -60,7 +60,7 @@ Os bindings `DB` (D1) e `BUCKET` (R2) são declarados em `.openai/hosting.json`.
 
 Configure as variáveis no ambiente de hospedagem ou em `.dev.vars` local, ignorado pelo Git. O código utiliza `MASTER_USER_ID`, `MASTER_LOGIN`, `MASTER_PASSWORD_HASH`, `MASTER_EMAIL`, `AUTH_RATE_SECRET`, `RESEND_API_KEY`, `MAIL_FROM`, `SITE_ORIGIN` e `SUPERFRETE_CONFIG_KEY`. Nunca coloque valores reais no repositório.
 
-O token SuperFrete é configurado pelo painel master e armazenada criptografada no banco. As variáveis e credenciais de produção não fazem parte desta exportação. Não reutilize os exemplos dos testes como credenciais reais.
+O token SuperFrete é configurado pelo painel master e armazenado criptografado no banco. As variáveis e credenciais de produção não fazem parte desta exportação. Não reutilize os exemplos dos testes como credenciais reais.
 
 ## Conteúdo da exportação
 
