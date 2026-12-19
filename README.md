@@ -18,7 +18,7 @@ Projeto de catálogo e atendimento digital para a Simão Ferramentas, desenvolvi
 
 ## Tecnologia
 
-JavaScript/TypeScript, React, Vinext/Vite, Cloudflare Workers, Drizzle, banco D1 e armazenamento de imagens R2. A publicação atual é gerenciada pelo Sites.
+HTML e CSS; JavaScript e TypeScript; React e Next.js com Vinext/Vite; Tailwind CSS; Node.js e npm; Cloudflare Workers e Wrangler; Drizzle ORM; Cloudflare D1 e Cloudflare R2. A publicação atual é gerenciada pelo Sites.
 
 O objetivo deste repositório é apresentar a implementação técnica. Marcas e imagens de produtos mantêm seus respectivos titulares; sua presença aqui não concede autorização de reutilização comercial.
 
